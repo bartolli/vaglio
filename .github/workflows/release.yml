@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     environment: npm   # match the env name configured in npm Trusted Publisher UI
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           persist-credentials: false
 
@@ -27,7 +27,7 @@ jobs:
 
       # Node 24 bundles npm 11.x ⇒ TP exchange native, no separate npm upgrade.
       # CI matrix in ci.yml still tests both 22 + 24 for consumer compatibility.
-      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: 24
           cache: 'pnpm'
